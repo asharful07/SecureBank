@@ -1,3 +1,72 @@
+
+
+## 📸 Application Screenshots
+
+### 🔐 Authentication
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+**Login Page**
+
+<img src="./Login.png" width="100%" alt="SecureBank Login Page"/>
+
+</td>
+<td width="50%" align="center">
+
+**Registration Page**
+
+<img src="./Register.png" width="100%" alt="SecureBank Registration Page"/>
+
+</td>
+</tr>
+</table>
+
+### 🏦 Banking Dashboard
+
+<p align="center">
+  <img src="./Dashboard.png" width="100%" alt="SecureBank Dashboard"/>
+</p>
+
+### 💳 Transaction History
+
+<p align="center">
+  <img src="./Transactions.png" width="100%" alt="SecureBank Transaction History"/>
+</p>
+
+---
+
+
+## 🎬 SecureBank — Project Demo
+
+<div align="center">
+
+### 🚀 Experience SecureBank in Action
+
+Watch the complete application walkthrough, including Login, Registration, Dashboard and Transactions.
+
+<br/>
+
+<a href="https://drive.google.com/file/d/1qD1B9dDdKaPsMXHxNC4H_PNvmaz58kTD/view" target="_blank">
+  <img src="https://img.shields.io/badge/▶-0969DA?style=for-the-badge&logoColor=white" alt="Play SecureBank Demo" width="100" height="100"/>
+</a>
+
+<br/>
+
+**▶ WATCH FULL DEMO**
+
+<sub>Click the circular play button to watch the project video.</sub>
+
+</div>
+
+---
+
+
+---
+
+
+
 # SecureBank – Full Stack Banking Management System
 
 A modern full-stack banking application built using Java, Spring Boot, React, Spring Security, JWT, and MySQL.
