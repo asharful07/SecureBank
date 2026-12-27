@@ -1,4 +1,10 @@
 
+<div align="center">
+  <img src="./securebank-banner.png" width="100%" alt="SecureBank Project Banner"/>
+</div>
+
+<br/>
+
 
 ## 📸 Application Screenshots
 
